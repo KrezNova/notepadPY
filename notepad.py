@@ -18,4 +18,5 @@ file_menu = tk.Menu(menu)
 file_menu.add_command(label="Save", command=save_file)
 menu.add_cascade(label="File", menu=file_menu)
 root.config(menu=menu)
+
 root.mainloop()
